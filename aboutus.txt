@@ -1,0 +1,31 @@
+<html>
+   <head>
+         <title></title>
+            <style>
+             header
+               {
+                  text-align:center;
+                   padding:3%;
+                   background-color:purple;
+                }
+               footer
+               {
+                 position:fixed;
+                 bottom:0;
+                 background-color:purple;
+                 width:100%;
+                 height:20%;
+                 font-size:24;
+                 text-align:center;
+               }
+          
+          </style>
+
+      </head>
+         <body> 
+            
+            <h1><header>Webpage details information about students details</header></h1>
+            <h2> welcome to login page</h2>
+            <h3>Company-specific refers to information, data</h3>
+         </body>
+  </html>
